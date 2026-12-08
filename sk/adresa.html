@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adresa a navigácia – Self checkin 4 Apartments Vila in City Centre</title>
+<meta name="claude:search" content="Bilingual Slovak and English guest guide for a self check-in apartment house in the Košice old town. Guests pick a topic with a flag: address and navigation, arrival and check-in, private parking with a photo route and payment details, city street parking. Clean white mobile-first layout with large type and photos.">
+<meta name="description" content="Self checkin 4 Apartments Vila in City Centre – Mäsiarska 14, Košice">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%237b5434'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'%3E14%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="wrap bar">
+  <a class="home-link" href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Mäsiarska 14</a>
+  <a class="lang-switch" href="../en/address.html" hreflang="en"><svg class="flag" viewBox="0 0 60 30" aria-hidden="true"><clipPath id="ukc"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></svg>English</a>
+</header>
+<main class="wrap">
+  <h1 class="page-title">Adresa a navigácia</h1>
+  <p class="lede">Budova stojí na Mäsiarskej ulici v starom meste, pár krokov od Hlavnej ulice.</p>
+  <section>
+    <address class="big-address">Mäsiarska 14<small>040 01 Košice, Slovensko</small></address>
+    <div class="btn-row">
+      <a class="btn" href="https://maps.app.goo.gl/QRsp5urPLBZfBPfj6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg>Navigovať</a>
+      <button class="btn ghost" type="button" id="copy" data-text="Mäsiarska 14, 040 01 Košice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>Kopírovať adresu</button>
+    </div>
+    <p class="copied" id="copied" aria-live="polite"></p>
+    <figure class="photo">
+      <img src="../img/budova.jpg" width="900" height="507" alt="Mäsiarska 14">
+      <figcaption>Vchod do budovy je označený šípkou.</figcaption>
+    </figure>
+  </section>
+  <nav class="next" aria-label="Guide"><a href="check-in.html">Príchod a check-in<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></a><a href="sukromne-parkovanie.html">Súkromné parkovanie<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></a><a href="mestske-parkovanie.html">Mestské parkovanie<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></a></nav>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var txt = this.dataset.text, out = document.getElementById('copied');
+  function done() { out.textContent = 'Adresa je skopírovaná.'; }
+  if (navigator.clipboard) { navigator.clipboard.writeText(txt).then(done, function () { out.textContent = txt; }); }
+  else { out.textContent = txt; }
+});
+</script>
+<footer class="wrap">Self checkin 4 Apartments Vila in City Centre, Mäsiarska 14, Košice</footer>
+</body>
+</html>
